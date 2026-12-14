@@ -42,3 +42,12 @@ class TestSeisou(unittest.TestCase):
             extract(folder / "sample.pdf", target)
             self.assertEqual(target.read_text(encoding="utf-8-sig"),
                              (folder / "sample.csv").read_text(encoding="utf-8-sig"))
+
+    def test_guide_examples(self):
+        self.assertEqual(parse("東棟 床洗浄 年4回 75.5㎡"), ("東棟 床洗浄", "75.5", "4"))
+        self.assertEqual(parse("合計 300㎡ 年1回"), ("合計", "300", "1"))
+
+    def test_standalone_lines(self):
+        for line in ("床洗浄", "年4回 75.5㎡", "ガラス清掃（年2回）", "ロビー 110㎡ 月2回"):
+            with self.subTest(line=line):
+                self.assertIsNone(parse(line))

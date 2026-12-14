@@ -6,6 +6,8 @@
 
 **出力には合計行や同名の行も含まれます。** そのまま足すと二重計上になる場合があります。必ず原本の見出し・注記と各行を照合してください。
 
+[自分の仕様書で使えるか確認する](GUIDE.md)　｜　[ZIPをダウンロード](https://github.com/t-oho-byte/seisou-pdf/archive/refs/heads/main.zip)
+
 ## インストール前に試す
 
 [架空の仕様書を開く](examples/sample.pdf) → [抽出した5行を確認する](examples/sample.csv)

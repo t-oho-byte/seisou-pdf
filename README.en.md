@@ -6,6 +6,8 @@ Extract candidate areas and annual frequencies from Japanese cleaning specificat
 
 **Totals and repeated labels are included.** Summing rows can double-count areas. Check each page, heading and footnote against the original.
 
+[Format guide and public document examples (Japanese)](GUIDE.md) · [Download ZIP](https://github.com/t-oho-byte/seisou-pdf/archive/refs/heads/main.zip)
+
 ## Preview without installing
 
 [Open the fictional PDF](examples/sample.pdf) → [Inspect all five CSV rows](examples/sample.csv)
