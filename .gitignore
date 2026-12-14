@@ -11,3 +11,6 @@
 !/.github/workflows/tests.yml
 !/examples/
 !/examples/sample.pdf
+!/examples/sample.csv
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/extraction.md

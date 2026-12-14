@@ -6,6 +6,14 @@ Extract candidate areas and annual frequencies from Japanese cleaning specificat
 
 **Totals and repeated labels are included.** Summing rows can double-count areas. Check each page, heading and footnote against the original.
 
+## Preview without installing
+
+[Open the fictional PDF](examples/sample.pdf) → [Inspect all five CSV rows](examples/sample.csv)
+
+On page one, 東館① 床洗浄 covers 1200.5 m² twice a year. The total (合計) on page two is extracted too. Use the page and line columns to check the source.
+
+[Report an extraction issue using a fictional example](https://github.com/t-oho-byte/seisou-pdf/issues/new?template=extraction.md)
+
 ## Quick start
 
 Python 3.10 or later, macOS or Linux. Run from the extracted directory. Installing dependencies requires network access.

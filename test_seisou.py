@@ -34,3 +34,11 @@ class TestSeisou(unittest.TestCase):
             self.assertEqual(rows[-1], ["2", "4", "合計", "300", "1"])
             with self.assertRaises(FileExistsError):
                 extract(source, out)
+
+    def test_published_example(self):
+        folder = Path(__file__).parent / "examples"
+        with TemporaryDirectory() as tmp:
+            target = Path(tmp) / "sample.csv"
+            extract(folder / "sample.pdf", target)
+            self.assertEqual(target.read_text(encoding="utf-8-sig"),
+                             (folder / "sample.csv").read_text(encoding="utf-8-sig"))
