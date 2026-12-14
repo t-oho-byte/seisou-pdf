@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/LICENSE
+!/seisou.py
+!/test_seisou.py
+!/pyproject.toml
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml
+!/examples/
+!/examples/sample.pdf

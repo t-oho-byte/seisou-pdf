@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seisou-pdf"
+version = "0.1.0"
+description = "Auditable extraction of Japanese cleaning specification rows"
+requires-python = ">=3.10"
+dependencies = ["pdfplumber>=0.11.9,<0.12"]
+
+[project.scripts]
+seisou-pdf = "seisou:main"
+
+[tool.setuptools]
+py-modules = ["seisou"]
